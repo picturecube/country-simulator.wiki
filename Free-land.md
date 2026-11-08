@@ -1,0 +1,1 @@
+A country captures free land using Math.random() functions. A country can use 1/3 of its resources (rounded down) to capture 1 pixel per resource.
